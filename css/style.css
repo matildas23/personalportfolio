@@ -1,0 +1,599 @@
+/* Global styles */
+body {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  margin: 0;
+  overflow-x: hidden;
+  background-color: #455954e2;
+  position: relative;
+  z-index: 0;
+}
+
+h1 {
+  color: white;
+  text-transform: uppercase;
+  font-family: sans-serif;
+  font-size: 45px;
+  position: relative;
+  left: 50px;
+  z-index: 5;
+  margin-left: 50px;
+  text-shadow: 12px 10px 10px rgba(143, 141, 141, 0.841);
+}
+
+
+/* Navigation bar styling */
+header.navbar {
+  position: fixed;
+  width: 100%;
+  background-color: rgb(255, 255, 255, 0.9);
+  z-index: 10;
+  display: flex;
+  justify-content: space-evenly;
+  padding: 20px;
+}
+
+header.navbar a {
+  text-decoration: none;
+  color: rgba(0, 0, 0, 0.8);
+  font-size: 28px;
+  font-weight: 400;
+  margin-right: 80px;
+}
+
+header.navbar a:hover {
+  color: white;
+  cursor: pointer;
+  background-color: #18272fb9;
+  padding: 20px;
+}
+/* End of navigation bar styling */
+
+
+
+/* Triangle animation retrieved from: 
+   https://learndesigntutorial.com/landing-page-design-only-html-css-with-animation-portfolio-website-design-with-css-animation/
+*/
+.shape {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.shape img {
+  position: absolute;
+  width: 100%;
+}
+
+.shape .shape1 {
+  right: -160px;
+  top: -50px;
+  width: 450px;
+  opacity: 0.3;
+  transform-origin: center;
+  animation: shape linear 20s infinite reverse;
+}
+
+.shape .shape2 {
+  left: -70px;
+  bottom: -50px;
+  width: 450px;
+  opacity: 0.3;
+  transform-origin: center;
+  animation: shape linear 20s infinite reverse;
+}
+
+@keyframes shape {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.shape .shape3 {
+  top: 0;
+  left: 0;
+  width: 250px;
+  opacity: 0.4;
+  transform-origin: center;
+  animation: shape3 linear 15s infinite;
+  transform: translate(-200px, -100px) rotate(0deg);
+}
+
+@keyframes shape3 {
+  100% {
+    transform: translate(1300px, 600px) rotate(360deg);
+  }
+}
+
+.shape .shape4 {
+  left: 0;
+  bottom: 0;
+  width: 150px;
+  opacity: 0.4;
+  transform-origin: center;
+  animation: shape4 linear 15s infinite 5s;
+  transform: translate(700px, 80px) rotate(0deg);
+}
+
+@keyframes shape4 {
+  100% {
+    transform: translate(1200px, -800px) rotate(360deg);
+  }
+}
+
+.shape .shape5 {
+  left: 500px;
+  top: 0;
+  width: 100px;
+  opacity: 0;
+  transform-origin: center;
+  animation: shape5 linear 15s infinite;
+  transform: translate(0, -150px) rotate(0deg);
+}
+
+@keyframes shape5 {
+  100% {
+    opacity: 1;
+    transform: translate(0, 800px) rotate(720deg);
+  }
+}
+
+
+/* Home page styling */
+.home-inner {
+  padding: 200px 0;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  z-index: 2;
+}
+
+.text {
+  margin-right: 40px;
+}
+
+.text h4 {
+  font-size: 30px;
+  font-weight: normal;
+  text-transform: uppercase;
+  position: relative;
+  color: white;
+}
+
+.text h4:before {
+  content: "";
+  position: absolute;
+  top: 105%;
+  width: 220px;
+  height: 4px;
+  background-color: #fff;
+}
+
+.text h1 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 80px;
+  margin: 40px 0px;
+  left: 0;
+  text-transform: uppercase;
+  color: #fff;
+  text-shadow: 10px 10px 12px rgba(143, 141, 141, 0.841);
+}
+
+.text p {
+  font-size: 27px;
+  font-style: italic;
+  line-height: 30px;
+  color: #fff;
+  margin-bottom: 50px;
+  padding: 10px;
+}
+
+.text .btn {
+  font-size: 30px;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 15px;
+  border: 3px solid #ffffff7a;
+}
+
+.text .btn:hover {
+  background-color: #ffffff40;
+  text-decoration: underline;
+}
+
+.image {
+  width: 500px;
+  height: 400px;
+  margin: 10px;
+}
+/* End of home page styling */
+
+
+/* About me page styling */
+.aboutme-container {
+  background: #f1f1f1;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin: 40px 100px 60px 100px;
+}
+
+.aboutme-text {
+  display: flex;
+  flex-direction: column;
+  margin: 10px 50px;
+  color: #455954;
+  font-size: larger;
+  line-height: 35px;
+  word-wrap: break-word;
+}
+
+.aboutme-container img {
+  width: 500px;
+  height: 400px;
+  box-shadow: 25px 30px 30px 0px rgba(128, 128, 128, 0.808);
+}
+
+#aboutme h2 {
+  font-size: 35px;
+  font-weight: bold;
+  color: white;
+  margin-left: 100px;
+  margin-top: 80px;
+}
+
+.quotes {
+  text-align: center;
+}
+
+.quote-slide {
+  color: #455954;
+  position: relative;
+  background: #f1f1f1f1;
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  margin: 40px 400px;
+}
+
+/* Code reference: https://stackoverflow.com/questions/56018226/how-to-autoplay-w3school-javascript-quotes-slideshow */
+.quoteSlides {
+  display: none;
+  padding: 40px 100px;
+  margin: 0 auto;
+}
+
+q {
+  font-size: larger;
+  font-style: italic;
+}
+
+.author {
+  font-size: larger;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #455954e2;
+}
+
+.prev1,
+.next1 {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 15px;
+  color: #455954;
+  border-radius: 50%;
+  font-weight: bold;
+  font-size: 40px;
+}
+
+.prev1 {
+  left: 10px;
+}
+.next1 {
+  right: 10px;
+}
+
+.prev1:hover,
+.next1:hover {
+  background-color: rgba(58, 58, 58, 0.8);
+  color: white;
+  padding: 10px 15px;
+}
+
+.social-links {
+  display: flex;
+  gap: 45px;
+  width: 100%;
+  font-size: 40px;
+  margin: 40px 100px 0px 100px;
+}
+
+/* Icon colour code retrieved from: https://codepen.io/nvite8008/pen/BaVPdBE?editors=1100 */
+.icon {
+  width: 70px;
+  height: 70px;
+  color: #fff;
+  border-radius: 40px;
+  transition: 0.3s ease all;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease-in-out;
+}
+
+.icon:hover {
+  transform: scale(1.3);
+  cursor: pointer;
+  box-shadow: 8px 5px 8px rgba(143, 141, 141, 0.841);
+}
+
+.github {
+  background: #ffffff;
+  color: #000;
+}
+
+.linkedin {
+  background: #0072b1;
+}
+
+.insta {
+  position: relative;
+  overflow: hidden;
+  background: transparent;
+}
+
+.insta::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  opacity: 1;
+  z-index: -1;
+  transition: 0.3s ease all;
+  background: radial-gradient(
+    circle at 30% 107%,
+    #fdf497 0%,
+    #fdf497 5%,
+    #fd5949 45%,
+    #d6249f 60%,
+    #285aeb 90%
+  );
+}
+
+.facebook {
+  background: #1877f2;
+}
+
+.disclaimer {
+  color: white;
+  font-size: x-large;
+  margin: 40px 100px 200px 100px;
+}
+/* End of about me page styling */
+
+
+/* Our team page styling */
+.teamintro {
+  display: flex;
+  flex-direction: column;
+  margin: 10px 40px;
+  color: #455954;
+  font-size: larger;
+  line-height: 35px;
+  word-wrap: break-word;
+}
+
+.team-container p {
+  display: flex;
+  flex-direction: column;
+  margin: 30px;
+  color: #455954;
+  font-size: large;
+  line-height: 35px;
+}
+
+.row {
+  margin-bottom: 60px;
+}
+
+.column {
+  float: left;
+  width: 25%;
+  height: 100%;
+}
+
+.card {
+  box-shadow: 0 15px 15px 0 rgba(0, 0, 0, 0.5);
+  margin: 0 15px;
+  transition: transform 0.2s;
+}
+
+.card img {
+  width: 100%;
+  height: 540px;
+}
+
+.card:hover {
+  transform: scale(1.1);
+}
+
+h3 {
+  margin: 0 0 15px 0;
+  text-align: center;
+  color: rgba(0, 0, 0, 0.75);
+}
+
+.container {
+  background-color: white;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+}
+
+.container p {
+  font-size: 24px;
+  margin: 10px 0;
+  color: rgba(0, 0, 0, 0.75);
+}
+
+.container strong {
+  margin-bottom: 20px;
+}
+
+.button {
+  font-size: 22px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  border: none;
+  padding: 10px;
+  color: white;
+  background-color: #455954e2;
+  text-align: center;
+  cursor: pointer;
+  width: 100%;
+  margin: 30px 0;
+}
+
+.button:hover {
+  background-color: #555;
+}
+
+@media screen and (max-width: 650px) {
+  .column {
+    width: 100%;
+    display: block;
+  }
+}
+/* End of our team page styling */
+
+
+/* Team, 2C, 2D, 2E, portfolio container styling */
+.team-container,
+.myposter-container,
+.proposal-container,
+.mvp-container,
+.portfolio-container {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  line-height: 40px;
+  font-size: large;
+  background-color: white;
+  padding: 10px 50px;
+  color: #455954;
+  display: flex;
+  flex-direction: column;
+  margin: 40px 100px 200px 100px;
+}
+
+.myposter-container strong,
+.proposal-container strong,
+.mvp-container strong,
+.portfolio-container strong {
+  font-size: 30px;
+}
+
+.myposter-container p,
+.proposal-container p,
+.mvp-container p,
+.portfolio-container p {
+  margin: 30px;
+}
+/* End of container styling */
+
+
+/* All slideshows styling */
+/* Code reference: https://www.w3schools.com/howto/howto_js_slideshow.asp */
+.myposter-slide,
+.proposal-slide,
+.mvp-slide,
+.finals-slide,
+.portfolio-slide {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.slideshows img {
+  width: 100%;
+}
+
+#slideshow2 .prev2,
+#slideshow2 .next2,
+#slideshow3 .prev3,
+#slideshow3 .next3,
+#slideshow4 .prev4,
+#slideshow4 .next4,
+#slideshow5 .prev5,
+#slideshow5 .next5,
+#slideshow6 .prev6,
+#slideshow6 .next6 {
+  cursor: pointer;
+  position: absolute;
+  padding: 16px 30px;
+  color: white;
+  font-weight: bold;
+  font-size: 22px;
+  transition: 0.6s ease;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+#slideshow2 .prev2,
+#slideshow3 .prev3,
+#slideshow4 .prev4,
+#slideshow5 .prev5,
+#slideshow6 .prev6 {
+  left: 15%;
+}
+
+#slideshow2 .next2,
+#slideshow3 .next3,
+#slideshow4 .next4,
+#slideshow5 .next5,
+#slideshow6 .next6 {
+  right: 15%;
+}
+
+#slideshow2 .alt-text,
+#slideshow3 .alt-text,
+#slideshow4 .alt-text,
+#slideshow5 .alt-text,
+#slideshow6 .alt-text {
+  text-align: center;
+  font-weight: bold;
+  font-style: italic;
+  color: #455954;
+}
+
+#slideshow2 .prev2,
+#slideshow2 .next2 {
+  top: 36%;
+}
+
+#slideshow3 .prev3,
+#slideshow3 .next3 {
+  top: 47.5%;
+}
+
+#slideshow4 .prev4,
+#slideshow4 .next4 {
+  top: 60.5%;
+}
+
+#slideshow5 .prev5,
+#slideshow5 .next5 {
+  top: 72.5%;
+}
+
+#slideshow6 .prev6,
+#slideshow6 .next6 {
+  top: 86.5%;
+}
+/* End of styling */

@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <script src="js/script.js"></script>
+    <title>Ann's Portfolio</title>
+  </head>
+
+  <body>
+    <!-- Navigation bar -->
+    <header class="navbar">
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#aboutme">About Me</a>
+        <a href="#ourteam">Our Team</a>
+        <a href="#designposter">2A</a>
+        <a href="#designproposal">2C</a>
+        <a href="#mvpfinal">2D & 2E</a>
+        <a href="#portfolio">Portfolio</a>
+      </nav>
+    </header>
+
+    <!-- Triangle animation -->
+    <!-- Code retrieved from: https://learndesigntutorial.com/landing-page-design-only-html-css-with-animation-portfolio-website-design-with-css-animation/ -->
+    <div class="shape">
+      <img class="shape1" src="images/shape1.svg" />
+      <img class="shape2" src="images/shape1.svg" />
+      <img class="shape3" src="images/shape1.svg" />
+      <img class="shape4" src="images/shape1.svg" />
+      <img class="shape5" src="images/shape1.svg" />
+    </div>
+
+    <!-- Home page -->
+    <div id="home" class="home-inner">
+      <div class="text">
+        <h4>Undergraduate UI/UX Design Student</h4>
+        <h1>Ann Qi</h1>
+        <p>"Welcome to my creative sanctuary..."</p>
+        <a href="#aboutme" class="btn">Learn more about me</a>
+      </div>
+      <img class="image" src="images/image2.jpg" />
+    </div>
+
+    <!-- About me page -->
+    <div id="aboutme">
+      <h1>About Me</h1>
+      <div class="aboutme-container">
+        <div class="aboutme-text">
+          <p>
+            <b><i>Welcome</i></b> to my web design journey!
+          </p>
+          <p>
+            Hello, my name is Ann, an undergraduate student at the University of
+            Queensland. Currently, I'm studying the Bachelor of Commerce and
+            Information Technology, majoring in business analytics and user
+            experience design.
+          </p>
+          <p>
+            I have developed a deep passion for web design because it allows me
+            to transform my creativity into digital forms. The design computing
+            studio course has been a rewarding learning experience, especially
+            working with my incredible team. I'm excited to continue this
+            journey and see what the future holds!
+          </p>
+        </div>
+        <img src="images/image2.jpg" alt="Ann Qi" class="aboutme-img" />
+      </div>
+
+      <h2 class="quotes">
+        Quotes - Let's share some inspiring quotes collected from the course...
+      </h2>
+
+      <!-- Slideshow code reference: https://stackoverflow.com/questions/56018226/how-to-autoplay-w3school-javascript-quotes-slideshow -->
+      <div id="slideshow1" class="quote-slide">
+        <div class="quoteSlides">
+          <q
+            >So, listen, to yourself and to those with whom you are speaking.
+            Your wisdom then consists not of the knowledge you already have, but
+            the continual search for knowledge, which is the highest form of
+            wisdom.</q
+          >
+          <p class="author">- Jordan Peterson</p>
+        </div>
+
+        <div class="quoteSlides">
+          <q>Fail often to succeed sooner.</q>
+          <p class="author">- Tom Kelly</p>
+        </div>
+
+        <div class="quoteSlides">
+          <q
+            >Always design a thing by considering it in its next larger context
+            - a chair in a room, a room in a house, a house in an environment,
+            an environment in a city plan.</q
+          >
+          <p class="author">- Eliel Saarinen</p>
+        </div>
+
+        <div class="quoteSlides">
+          <q
+            >Good design begins with honesty, asks tough questions, comes from
+            collaboration and from trusting your intuition.</q
+          >
+          <p class="author">- Freeman Thomas</p>
+        </div>
+
+        <div class="quoteSlides">
+          <q>In design, sometimes one plus one equals three.</q>
+          <p class="author">- Josef Albers</p>
+        </div>
+
+        <div class="quoteSlides">
+          <q
+            >I've been amazed at how often those outside the discipline of
+            design assume that what designers do is decoration. Good design is
+            problem solving.</q
+          >
+          <p class="author">- Jeffrey Veen</p>
+        </div>
+
+        <a class="prev prev1" onclick="plusSlides(-1, 1)">&#10094;</a>
+        <a class="next next1" onclick="plusSlides(1, 1)">&#10095;</a>
+      </div>
+
+      <h2>Socials</h2>
+      <!-- Social link icons retrieved from: https://www.w3schools.com/icons/fontawesome_icons_brand.asp -->
+      <div class="social-links">
+        <a class="icon github"><i class="fa fa-github"></i></a>
+        <a class="icon linkedin"><i class="fa fa-linkedin"></i></a>
+        <a class="icon insta"><i class="fa fa-instagram"></i></a>
+        <a class="icon facebook"><i class="fa fa-facebook"></i></a>
+      </div>
+
+      <p class="disclaimer">
+        (* Disclaimer: The social links above are for demonstration purposes
+        only.)
+      </p>
+    </div>
+
+    <!-- Our team page -->
+    <div id="ourteam">
+      <h1>About Our Team</h1>
+
+      <div class="team-container">
+        <p class="teamintro">
+          <b>Hello!</b>
+          We are team "Elon Task", a team of four UQ students with diverse
+          backgrounds and skill sets. Each one of us has a unique role in the
+          team project. For each deliverable, we delegate tasks evenly and
+          utilize several team collaboration tools including Messenger, Miro,
+          Canvas, and Google drive. As a team, we prioritize effective
+          communication and actively solving problems. We actively conducting
+          meetings for every project deliverable, ensuring that everyone
+          understands their roles and responsibilities. Despite our difference
+          in personalities, we shared a common goal - to create a user-friendly
+          and interactive parking help website! Explore our profiles below and
+          discover the faces and talents that made everything happen!
+          <br />(*Disclaimer: All email addresses provided below are for
+          demonstration purposes only. )
+        </p>
+
+        <div class="row">
+          <!-- Team member 1 -->
+          <div class="column">
+            <div class="card">
+              <img src="images/ourteam1.jpg" alt="jilong" />
+              <div class="container">
+                <h3>Ji Long<br />(Postgraduate)</h3>
+                <p>
+                  <strong>Key roles & contributions</strong>
+                  Hi, my name is Ji and I act as the plant and the designer in
+                  this project. My key responsibilities include creating
+                  prototypes, storyboards, and refining web interface design. My
+                  goal is to create a user-centric and aesthetically pleasing
+                  website.
+                </p>
+
+                <p>
+                  <u
+                    ><i><b>Email:</b> jilong2023@gmail.com</i></u
+                  >
+                </p>
+                <button class="button" onclick="sendEmail()">Contact Me</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Team member 2 -->
+          <div class="column">
+            <div class="card">
+              <img src="images/ourteam2.jpg" alt="xinhui" />
+              <div class="container">
+                <h3>Xinhui Chong<br />(Undergraduate)</h3>
+
+                <p>
+                  <strong>Key roles & contributions</strong>
+                  Hi, my name is Xinhui and I act as the resource investigator
+                  and the documentor in the project. My key responsibilities
+                  include conducting thorough background research, defining
+                  target audiences, and documenting processes throughout the
+                  design.
+                </p>
+
+                <p>
+                  <u
+                    ><i><b>Email:</b> xinhuichong@gmail.com</i></u
+                  >
+                </p>
+
+                <button class="button" onclick="sendEmail()">Contact Me</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Team member 3 -->
+          <div class="column">
+            <div class="card">
+              <img src="images/ourteam3.jpg" alt="ann" />
+              <div class="container">
+                <h3>Ann Qi<br />(Undergraduate)</h3>
+                <p>
+                  <strong>Key roles & contributions</strong>
+                  Hi, my name is Ann and I am the facilitator in this project.
+                  My repsonsibilities include monitoring progress and ensuring
+                  effective team communications. I am also the lead HTML & CSS
+                  coder for developing our web interface.
+                </p>
+
+                <p>
+                  <u
+                    ><i><b>Email:</b> annqi2000@gmail.com</i></u
+                  >
+                </p>
+
+                <button class="button" onclick="sendEmail()">Contact Me</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Team member 4 -->
+          <div class="column">
+            <div class="card">
+              <img src="images/ourteam4.jpg" alt="chelsi" />
+              <div class="container">
+                <h3>Chelsi Coker<br />(Undergraduate)</h3>
+                <p>
+                  <strong>Key roles & contributions</strong>
+
+                  Hi, my name is Chelsi and I'm the team leader and the main
+                  JavaScript coder of our team. My main responsibilities include
+                  guiding the team towards our goals, monitoring the team
+                  process at different stages, and handling data fetching
+                  related coding tasks.
+                </p>
+                <p>
+                  <u
+                    ><i><b>Email:</b> chelsicoker@gmail.com</i></u
+                  >
+                </p>
+
+                <button class="button" onclick="sendEmail()">Contact Me</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Design Poster page -->
+    <div id="designposter">
+      <h1>2A - Design Poster</h1>
+
+      <div class="myposter-container">
+        <p>
+          <strong>Task</strong> <br />The design poster was based on exploring
+          datasets from the State Library of Queensland datasets, Australian
+          Broadcasting Corporation (ABC), and Brisbane City Council (BBC). The
+          aim was to brainstorm ideas based on these datasets and create a
+          poster to pitch an idea. It was the first step into the design
+          process.
+        </p>
+
+        <p>
+          <strong>Development</strong><br />After exploring the datasets from
+          Brisbane City Council, I came up with two ideas focused on flora and
+          fauna, and public spaces. I research some existing applications for
+          inspiration and did some sketches for my ideas. Eventually, I decided
+          to go with the flora and fauna topic and wanted to make an interactive
+          map-based website. My inspiration came from the Scale of the Universe
+          and Atlas of Living Australia. I wanted to combine the features from
+          these websites and allow users to learn about Brisbane wildlife in a
+          more engaging way. During the process, I faced some challenges
+          including finding a realistic map of Brisbane City for the poster and
+          generate meaningful interactions. The final poster also went through
+          several design changes because I wanted it to be well-structured. The
+          progress of my poster is showcased in the slideshow below.
+        </p>
+
+        <p>
+          <strong>Reflection</strong>
+          <br />
+          The individual design poster was a good practice to help me explore
+          and ideate. Initially, I misunderstood the purpose of creating this
+          poster because I thought it was to create a new application. After
+          seeing some examples and ideas from previous students and peers, I
+          realised that this poster was to encourage us to present datasets in
+          an engaging and meaningful way. While I was passionate about my
+          concept, I also realised that it needed more improvements, including
+          defining the target audience and user interactions. Overall, I was
+          content with my final poster and received valuable feedback from
+          tutors. This deliverable marked a significant first step in my design
+          journey, providing valuable learning experience.
+        </p>
+
+        <div id="slideshow2" class="myposter-slide">
+          <div class="slideshows">
+            <img src="images/idea1.jpg" alt="idea1" />
+            <p class="alt-text">Idea 1 - Flora and Fauna</p>
+          </div>
+          <div class="slideshows">
+            <img src="images/idea2.jpg" alt="idea2" />
+            <p class="alt-text">Idea 2 - Public Spaces</p>
+          </div>
+          <div class="slideshows">
+            <img src="images/inspo1.jpg" alt="inspo1" />
+            <p class="alt-text">Atlas of Living Australia</p>
+          </div>
+          <div class="slideshows">
+            <img src="images/inspo2.jpg" alt="inspo2" />
+            <p class="alt-text">The Scale of the Universe</p>
+          </div>
+          <div class="slideshows">
+            <img src="images/myposter.png" alt="my poster" />
+            <p class="alt-text">Final Poster</p>
+          </div>
+
+          <a class="prev prev2" onclick="plusSlides(-1, 2)">&#10094;</a>
+          <a class="next next2" onclick="plusSlides(1, 2)">&#10095;</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Design Proposal page -->
+    <div id="designproposal">
+      <h1>2C - Design Proposal</h1>
+
+      <div class="proposal-container">
+        <p>
+          <strong>Task</strong>
+          <br />
+          For this deliverable, we were asked to form a team and generate a
+          specific design concept to be developed over the semester. The design
+          concept was based on the three datasets provided by the Australian
+          Government and the proposal was taken in the form of a presentation in
+          the studio.
+        </p>
+
+        <p>
+          <strong>Development</strong>
+          <br />
+          Our proposed concept was based on an event-specific parking assistance
+          website, designed to assist users in efficiently finding alternative
+          parking options upon their location search. The main components of the
+          website include a search engine, search result display and, map
+          guidance. Our design concept was based on events locations and parking
+          sign locations datasets provided by Brisbane City Council.
+        </p>
+
+        <p>
+          My main contribution in this assessment was creating our presentation
+          slides, conducting background research, defining target audience and
+          sketching our web interface. Based on our chosen datasets, I initiated
+          my research on Brisbane's special events and traffic management
+          guidelines. I aligned the background research with parking situations
+          during event times to support our design concept. Furthermore, I
+          explored existing applications to support our concept, which helped us
+          define our main functions and distinguish us from similar
+          applications. With our target audience, we conclude that our primary
+          users would be drivers and I define our target audience in further
+          details. It became evident that students and event enthusiasts would
+          be our primary users as they regularly attend events and seek for
+          timely parking solutions. Once we discussed our core concept and
+          components for the website, I sketched the landing page and the search
+          results page based on the whole team's agreement.
+        </p>
+
+        <div id="slideshow3" class="proposal-slide">
+          <div class="slideshows">
+            <img src="images/designconcept.png" alt="designconcept" />
+            <p class="alt-text">Design Concept</p>
+          </div>
+          <div class="slideshows">
+            <img src="images/research.png" alt="research" />
+            <p class="alt-text">Background Research</p>
+          </div>
+          <div class="slideshows">
+            <img src="images/similarapps.png" alt="similarapps" />
+            <p class="alt-text">Similar Applications</p>
+          </div>
+          <div class="slideshows">
+            <img src="images/lowfi1.png" alt="lowfi1" />
+            <p class="alt-text">Low-fidelity Prototype Sketches</p>
+          </div>
+          <div class="slideshows">
+            <img src="images/lowfi2.png" alt="lowfi2" />
+            <p class="alt-text">Low-fidelity Prototype Sketches</p>
+          </div>
+
+          <a class="prev prev3" onclick="plusSlides(-1, 3)">&#10094;</a>
+          <a class="next next3" onclick="plusSlides(1, 3)">&#10095;</a>
+        </div>
+        <p>
+          <strong>Reflection</strong>
+          <br />
+          The final delivery of our design proposal was a success and we
+          received valuable feedback for further development. However, my team
+          faced challenges during the initial phase because everyone came into
+          the team with different design concepts, and we struggled to generate
+          a new idea that satisfied everyone. Therefore, we spent a lot of time
+          revisiting the datasets and brainstorming new ideas. Reflecting on
+          that, I believe we could have been more efficient by building upon
+          existing ideas rather than starting from scratch. This experience
+          helped me learned the importance of the initial stage in a team
+          project, as it lays the groundwork for our design. Regarding my
+          contribution, I recognised that I could have conducted further
+          research to strengthen our concept.
+        </p>
+      </div>
+    </div>
+
+    <!-- MVP & Final prodouct page -->
+    <div id="mvpfinal">
+      <h1>2D & 2E - MVP to Final Product</h1>
+
+      <div class="mvp-container">
+        <p>
+          <strong>Task</strong>
+          <br />
+          For this deliverable, we are required to demonstrate our minimum
+          viable product (MVP) and outline the key features of the website
+          through a presentation. The aim of this assessment was to evaluate our
+          team's progress and reflect on it.
+        </p>
+
+        <p>
+          <strong>MVP Development</strong>
+          <br />
+          In this assessment, I helped refine our target audience and created a
+          high-fidelity prototype of our web interface. Based on the feedback we
+          received after the design proposal, we realised the need to reconsider
+          our initial target audience of students. It became apparent that
+          students might not be the primary users for our website as many of
+          them may not own cars or drive to event. After thorough discussions
+          with the team, we decided to shift our target audience to Uber
+          drivers. My teammate, Xinhui, assisted by conducting further
+          background research on the refined user group. My main contribution in
+          the MVP process was the development of our web interface. Starting
+          with our initial sketches, Chelsi designed the website logo and I
+          began exploring for a suitable colour theme. I opted for a blue colour
+          palette, signifying the commonly known blue parking logo. Given that
+          our website's core features included the search engine and the search
+          result display, I aimed for a clean and minimalistic design. I centred
+          the search bar on the landing page with slogans that will capture
+          user's attention immediately. For the MVP, I added an “About Us” page
+          and a login function, although the login feature was just for
+          demonstration purposes at this stage. Furthermore, I also went through
+          several design iterations, particularly on the landing page design,
+          debating between a fixed design and one with an animation.
+        </p>
+
+        <div id="slideshow4" class="mvp-slide">
+          <div class="slideshows">
+            <img src="images/mvpprocess.jpg" alt="mvp" />
+            <p class="alt-text">Minimum Viable Product</p>
+          </div>
+          <div class="slideshows">
+            <img src="images/targetaudience.png" alt="targetaudience" />
+            <p class="alt-text">Refined Target Audience</p>
+          </div>
+          <div class="slideshows">
+            <img src="images/projectcolor.png" alt="projectcolor" />
+            <p class="alt-text">Colour Theme</p>
+          </div>
+          <div class="slideshows">
+            <img src="images/version1.png" alt="version1" />
+            <p class="alt-text">First Version Design</p>
+          </div>
+          <div class="slideshows">
+            <img src="images/version2.png" alt="version2" />
+            <p class="alt-text">Second Version Design</p>
+          </div>
+
+          <a class="prev prev4" onclick="plusSlides(-1, 4)">&#10094;</a>
+          <a class="next next4" onclick="plusSlides(1, 4)">&#10095;</a>
+        </div>
+
+        <p>
+          <strong>MVP Reflection</strong>
+          <br />
+          This assessment marked a significant milestone in our team project as
+          we neared the completion of the project. It helped me learned the
+          essential components of an MVP, including having a clear interaction
+          plan, measurable success criteria, and presenting the near-complete
+          website. During the website interface design, I also gained a deeper
+          understanding into the concept of iterative design, which emphasizes
+          the repetitive process for continuous product improvements and
+          refinements. Upon reflection, I recognised the potential to conduct
+          surveys with our peers or drivers to support our target audience
+          refinement. In terms of the visual design of the website, I felt that
+          I could have incorporated more interactions, such as, car animations
+          on the landing page or additional options for users in case no results
+          were available. As a team, we felt short in terms of the functional
+          features of the website at this stage. Taking a more proactive role in
+          assisting with the functional coding could have been an area where I
+          contributed more effectively.
+        </p>
+
+        <p>
+          <strong>Task</strong>
+          <br />
+          This deliverable consists of the final product demonstration, an A3
+          poster, and a report documenting our design process and reflections.
+        </p>
+
+        <p>
+          <strong>Final Product Development</strong>
+          <br />
+          For the final product, the team reviewed all the core components of
+          the website to ensure their functionality. Once we had confirmed that
+          all features were operating as intended, I proceed to finalise the web
+          interface. There were several changes made based on the feedback
+          received after the MVP. With Chelsi's assistance, I successfully hid
+          the drop-down container on the landing page to enhance its visual
+          presentation. On the result page, I added a bookmark feature and hover
+          effects for each result containers. These enhancements inform users of
+          their current status and enable them to save parking sign locations.
+          Furthermore, we added a “P” logo on the same page to collect all the
+          saved locations.
+        </p>
+
+        <p>
+          For the A3 poster, I created a project timeline to illustrate the
+          various stages in our design development. I led the presentation by
+          walking through each step. In terms of the final report, I composed
+          the critical reflection on our final product, with a focus on what
+          went well and what didn't. I also proposed further improvements for
+          the project. Overall, the final design closely aligned with our
+          initial sketches but with notable improvements in the functional
+          aspects.
+        </p>
+
+        <div id="slideshow5" class="finals-slide">
+          <div class="slideshows">
+            <img src="images/finalversion.png" alt="finalversion" />
+            <p class="alt-text">Final Design</p>
+          </div>
+          <div class="slideshows">
+            <img src="images/resultpage.png" alt="resultpage" />
+            <p class="alt-text">Result Page</p>
+          </div>
+          <div class="slideshows">
+            <img src="images/timeline.png" alt="timeline" />
+            <p class="alt-text">Project Timeline</p>
+          </div>
+          <div class="slideshows">
+            <img src="images/usertesting.jpg" alt="usertesting" />
+            <p class="alt-text">User Testing</p>
+          </div>
+          <div class="slideshows">
+            <img src="images/improvement.png" alt="Improvement" />
+            <p class="alt-text">Improvement Reflection</p>
+          </div>
+
+          <a class="prev prev5" onclick="plusSlides(-1, 5)">&#10094;</a>
+          <a class="next next5" onclick="plusSlides(1, 5)">&#10095;</a>
+        </div>
+        <p>
+          <strong>Reflection</strong>
+          <br />
+          As a team, we considered our final delivery a success, with our web
+          interface displayed as intended, all core components including the
+          search engine, result display and bookmark function working
+          seamlessly. The final product was what we envisioned in the beginning.
+          However, we also acknowledged areas where we fell short, especially
+          the absence of a proposed component - map guide. During our MVP
+          discussion, we had envisioned incorporating a Google map on the result
+          page with drop pins marking parking sign locations. However, due to
+          our limited coding skills within the team, we failed to implement that
+          feature. The login feature was also omitted from the final product
+          because we deemed it unnecessary for the website's current purpose. In
+          the future, the login feature could be revisited and further
+          developed. Furthermore, I recognised potential for more user-centric
+          considerations, such as adding a second search bar on the result page,
+          allowing users the option to search again.
+        </p>
+
+        <p>
+          In conclusion, this project has given me a rewarding learning
+          experience. With each assessment task completed, I gain a deeper
+          understanding of the design process: ideate, prototype, implement,
+          test and define. Throughout this journey, I learned the importance of
+          iterative design and gained an appreciation for critical reflections.
+          As I continued to improve my web design skills and work with datasets,
+          I feel more confident about my future projects.
+        </p>
+      </div>
+    </div>
+
+    <!-- Portfolio page -->
+    <div id="portfolio">
+      <h1>Portfolio</h1>
+
+      <div class="portfolio-container">
+        <p>
+          <strong>Goal</strong>
+          <br />
+          The final deliverable for the design studio was to create a portfolio
+          website which includes information regarding an about us page, course
+          reflection, and personal progress made towards assessment 2A, 2B, 2C,
+          2D & 2E.
+        </p>
+
+        <p>
+          <strong>Development</strong>
+          <br />
+          Prior to creating the website, I looked at examples from previous
+          years and gained a clear understanding of what was expected. Then I
+          created a sitemap to determine the basic structure and the main
+          components for the website. I chose a green and white colour theme in
+          order to create a clean and minimalistic web interface. To add more
+          personality to the website, I chose the “Gill Sans” font and
+          incorporated a floating triangle animation for the landing page.
+          Furthermore, I added slideshows throughout the pages to enhance the
+          visual presentation of contents and allows for more user interactions.
+          Although the final layout of the website was quite different to the
+          planned one. Initially, I had designed it with a side navigation bar
+          icon that would allow the users to toggle on and off. However, due to
+          the rubric requirement of a one-page style website, I adapted the
+          design to feature a fixed navigation bar located at the top of the
+          screen.
+        </p>
+
+        <div id="slideshow6" class="portfolio-slide">
+          <div class="slideshows">
+            <img src="images/sitemap.png" alt="sitemap" />
+            <p class="alt-text">Sitemap</p>
+          </div>
+          <div class="slideshows">
+            <img src="images/colortheme.png" alt="colortheme" />
+            <p class="alt-text">Colour Palette</p>
+          </div>
+          <div class="slideshows">
+            <img src="images/homepageinspo.png" alt="homepageinspo" />
+            <p class="alt-text">Landing Page Inspiration</p>
+          </div>
+
+          <a class="prev prev6" onclick="plusSlides(-1, 6)">&#10094;</a>
+          <a class="next next6" onclick="plusSlides(1, 6)">&#10095;</a>
+        </div>
+
+        <p>
+          <strong>Reflection</strong>
+          <br />
+          In creating this portfolio website, I was able to utilize skills
+          acquired from DECO1400, including html, css and JavaScript. As
+          anticipated, challenges occurred along the way, particularly with the
+          originally envisioned interface design. Although I had to make several
+          adjustments along the way, I was content with the final product.
+          Through this creation process, I learned the vital importance of
+          documenting your project progressions and have a portfolio to showcase
+          your works.
+        </p>
+
+        <p>
+          <strong>Course Reflection</strong>
+          <br />
+          Coming into DECO 1800, I didn't know what design computing studio was
+          and what to expect from this course. While my primary goal was to get
+          a 5 in this course, I learned more valuable lessons from it. At the
+          beginning of the course, I didn't understand the objectives of each
+          assessment and struggled to conceptualise ideas based on datasets.
+          Soon I learned that the aim was to create an application which
+          presents datasets in an engaging way. With all the ideas that I came
+          up with, I didn't think that they were good ideas and chose to not
+          stick with it. At the end of it, I learned that there are no good or
+          bad design ideas but the fact that you can address a solution through
+          your design. The ability to refine and iterate the design process was
+          something I never realised in my design journey.
+        </p>
+
+        <p>
+          As this course was heavily based on team work, I also learned valuable
+          lessons on working in a team. Everyone came into the team with a
+          different background and skills. Throughout the process, I learned the
+          importance of embracing diversity and always encourage open
+          communication. I appreciate my team a lot in achieving our final
+          product because we all made contributions towards our common goal. It
+          is common to have conflicts in a team setting, but I learned to raise
+          the problems early and actively seek solutions to resolve it.
+        </p>
+
+        <p>
+          Furthermore, this course also allowed me to exercise my web design
+          skills acquired in DECO1400. I was able to expand upon my skills and
+          learn to work with datasets, PHP and more JavaScript. Throughout the
+          course, I received valuable feedback and insights from the workshops
+          and studios. I have developed a newfound appreciation for reflecting
+          on all the work because it helps you learn from experiences and
+          continuously improve. Overall, my experience in this course has been
+          incredibly rewarding. I was proud of achieving all the milestones and
+          the friendships that I made working with my team.
+        </p>
+
+        <p>
+          <strong>References</strong>
+
+          <br />
+          1. Admin. (2021, 06 16). Landing Page Design Only HTML & CSS With
+          Animation | Portfolio Website Design With CSS Animation. Retrieved
+          from Learn Design:
+          https://learndesigntutorial.com/landing-page-design-only-html-css-with-animation-portfolio-website-design-with-css-animation/
+          <br />
+
+          2. Council, B. C. (2023, 08 26). Special event parking. Retrieved from
+          Brisbane City Council:
+          https://www.brisbane.qld.gov.au/traffic-and-transport/parking-in-brisbane/special-event-parking
+          <br />
+          3. Prindle, J. (2023, 11 01). 15 Minimalist Color Palettes to Jump
+          Start Your Creative Business. Retrieved from Jordan Prindle Designs:
+          https://www.jordanprindledesigns.com/blog/color-palettes
+          <br />
+          4. Roads, T. S. (2022, 07). Event Traffic Management Design
+          Guidelines. Retrieved from Event Traffic Management Design Guidelines
+          - July 2022
+          <br />
+          5. w3schools. (2023, 11 03). How TO - Slideshow. Retrieved from
+          w3schools: https://www.w3schools.com/howto/howto_js_slideshow.asp
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
